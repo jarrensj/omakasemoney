@@ -5,7 +5,7 @@ export default function Home() {
         <h1 className="text-4xl font-bold">yo</h1>
       </main>
       <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <p>footer</p>
+        <a href="https://discord.gg/PeCEeQnJG2" target="_blank" rel="noopener noreferrer">Discord</a>
       </footer>
     </div>
   );
